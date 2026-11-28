@@ -373,7 +373,7 @@ See [Staff and roles](docs/features/staff-and-roles.md) and [SECURITY.md](docs/S
 
 ## Design system
 
-Space Works Organization follows the [Space Works design system](https://spaceworks-labs.github.io/SpaceWorks-Design-System/)
+Space Works Organization follows the [Space Works design system](https://system.spaceworkslabs.tech/)
 ([repository](https://github.com/SpaceWorks-Labs/SpaceWorks-Design-System)): Outfit for body and UI, Gilroy ExtraBold
 for display headings, 10 px controls, light and dark themes with the circle reveal, and reduced motion respected
 everywhere. The brand files are synced from a pinned design-system release with `npm run design:sync`, and
